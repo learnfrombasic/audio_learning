@@ -1,0 +1,14 @@
+datasets==4.5.0
+huggingface_hub==1.4.1
+ipython==8.37.0
+ipython==8.12.3
+librosa==0.11.0
+matplotlib==3.10.8
+numpy==2.4.2
+pandas==3.0.0
+python-dotenv==1.2.1
+seaborn==0.13.2
+torch==2.10.0
+tqdm==4.67.3
+transformers==5.1.0
+wandb==0.25.0

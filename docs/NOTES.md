@@ -12,8 +12,12 @@
 - trivitaai/vietnamese-spoken-normalization
 - trivitaai/VTVGo_Speech_Dataset 
 - trivitaai/VTVGo_Speech_Dataset_2 
+- trivitaai/VTVGo_Speech_Dataset_3
 - vinhainsec/vlsp2023-vietnamese-asr 
 - doof-ferb/fpt_fosd 
+- qhuy242/VNAVC
+- vinhdq17test/vinhdq17
+- minhtien2405/fptu-vovinam-dataset
 
 _Note:_
 
